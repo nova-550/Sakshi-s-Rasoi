@@ -1,0 +1,24 @@
+/* PART 2: HERO. Palette: slate, brand red, cream, brass gold. Nothing else. */
+.hero{position:relative;min-height:calc(100vh - 72px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:30px;padding:48px 56px;overflow:hidden;
+background:linear-gradient(90deg,#121214 0,#121214ee 30%,#12121470 62%,#12121428 100%),linear-gradient(0deg,#121214 0,transparent 22%),url("../assets/hero-spices.jpg") center bottom/cover,#121214}
+.hero-copy{max-width:600px}
+.kicker{font:800 15px var(--ui);letter-spacing:.18em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.kicker::before{content:"";width:44px;height:2px;background:var(--gold)}
+h1{font:400 clamp(44px,5.4vw,84px)/1.04 var(--display);color:var(--ink)}
+.mr{font:400 clamp(26px,2.8vw,36px) var(--deva);color:var(--gold);margin:20px 0 14px}
+.lead{max-width:500px;font-size:19px;font-weight:600;color:#e9dfc8;margin-bottom:32px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:36px}
+.trust{display:flex;flex-wrap:wrap;border-top:1px solid #ffffff22;padding-top:18px}
+.trust li{font:800 15px var(--ui);color:var(--cream);padding-right:22px;margin-right:22px;border-right:1px solid #ffffff2a}.trust li:last-child{border:0}
+/* Real product photography from the leaflet, standing on the slate surface */
+.still{position:relative;width:100%;max-width:660px;height:min(600px,78vw);justify-self:center}
+.still::before{content:"";position:absolute;left:2%;right:2%;bottom:1%;height:9%;border-radius:50%;background:#000;filter:blur(22px);opacity:.75}
+.p{position:absolute;width:auto;filter:drop-shadow(0 26px 22px #000a) drop-shadow(0 4px 6px #0008);opacity:0;transform:translateY(24px);animation:rise 1s cubic-bezier(.2,.7,.2,1) forwards;transition:translate .4s}
+.p:hover{translate:0 -8px}
+.chutney{right:-2%;bottom:7%;height:82%;z-index:1;animation-delay:.1s}
+.chicken{left:0;bottom:3%;height:52%;z-index:2;animation-delay:.3s}
+.mutton{left:27%;bottom:-1%;height:63%;z-index:4;animation-delay:.5s}
+.biryani{left:60%;bottom:5%;height:52%;z-index:3;animation-delay:.4s}
+@keyframes rise{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.p{opacity:1;transform:none}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding:32px 20px 48px}.still{order:-1}}

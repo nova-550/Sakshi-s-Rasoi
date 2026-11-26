@@ -1,0 +1,20 @@
+/* PART 6: BULK DESK */
+.desk{max-width:1280px;margin:auto;padding:110px 56px}
+.desk h2{font:400 clamp(34px,3.8vw,56px)/1.1 var(--display);margin-bottom:12px}
+.desk-sub{font-size:19px;font-weight:600;color:#d8cbb0;max-width:620px;margin-bottom:34px}
+#deskTeaser{border:1px solid #ffffff26;border-radius:6px;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+#deskTeaser p{font-size:19px;font-weight:600;max-width:560px}
+#deskBody{display:none;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px}
+body[data-mode=wholesale] #deskBody{display:grid}body[data-mode=wholesale] #deskTeaser{display:none}
+.dtable{background:#1b1c20;border:1px solid #ffffff1a;border-radius:6px;padding:8px 22px 22px}
+.dtable table{width:100%;border-collapse:collapse;font:600 15px var(--ui)}.dtable th{text-align:left;font:800 12px var(--ui);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);padding:14px 8px;border-bottom:1px solid #ffffff2a}
+.dtable td{padding:12px 8px;border-bottom:1px solid #ffffff14}.dtable .none{color:#cdbf9f;padding:28px 8px}
+.dtable input,.dform input,.dform select,#deskSel{background:#0f0f11;border:1px solid #ffffff2e;color:#fff;border-radius:6px;padding:10px 12px;font:600 15px var(--ui);width:100%}
+.dtable td input{width:84px;padding:7px 10px}.rm{background:none;border:0;color:#cdbf9f;cursor:pointer;font-size:16px}.rm:hover{color:var(--red)}
+.dadd{display:flex;gap:10px;margin-top:18px}#deskKg{width:96px}
+#deskSum{display:grid;grid-template-columns:1fr auto;gap:6px 24px;margin-top:20px;font:600 16px var(--ui);color:#e4d9c0}#deskSum b{text-align:right}
+#deskSum .gt{font:400 24px var(--display);color:var(--ink);border-top:1px solid #ffffff2a;padding-top:10px;margin-top:6px}#deskSum p{grid-column:1/-1;color:var(--gold);font-size:14px}
+.dform{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}.dform h3{grid-column:1/-1;font:400 26px var(--display);margin-bottom:2px}
+.dform .full{grid-column:1/-1}.dform label{display:flex;gap:10px;align-items:center;font-weight:600;color:#e4d9c0}.dform label input{width:auto}
+#deskErr{grid-column:1/-1;color:#ff9b8f;font-weight:700;min-height:22px}.dact{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px}.dnote{grid-column:1/-1;font:700 12px var(--ui);letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+@media(max-width:1000px){#deskBody{grid-template-columns:1fr}.desk{padding:72px 20px}.dtable{overflow-x:auto}.dtable table{min-width:560px}}

@@ -1,0 +1,14 @@
+/* PART 7: FOOTER */
+.site-footer{background:#0c0c0e;border-top:4px solid var(--red)}
+.fcta{max-width:1280px;margin:auto;padding:80px 56px 56px;display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap;border-bottom:1px solid #ffffff1a}
+.fcta h2{font:400 clamp(30px,3.4vw,48px)/1.12 var(--display);max-width:640px}
+.fcta div{display:flex;gap:12px;flex-wrap:wrap}
+.fcols{max-width:1280px;margin:auto;padding:56px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+.fbrand .crest{width:84px;height:84px;font-size:17px;gap:2px;margin-bottom:16px}.fbrand .crest svg{width:30px;margin-bottom:-3px}
+.fmr2{font:400 26px var(--deva);display:block;margin-bottom:8px}
+.fcols p,.fcols li,.fcols a{font-weight:600;color:#d8cbb0;text-decoration:none;font-size:16px}
+.fcols h4{font:800 13px var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.fcols ul{list-style:none;display:grid;gap:8px}.fcols a:hover{color:#fff}
+.fbase{max-width:1280px;margin:auto;padding:22px 56px 34px;border-top:1px solid #ffffff1a;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font:600 14px var(--ui);color:#a99d84}
+.fbase b{color:var(--gold);letter-spacing:.06em}
+@media(max-width:900px){.fcta,.fcols,.fbase{padding-left:20px;padding-right:20px}.fcols{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}}

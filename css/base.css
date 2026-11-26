@@ -1,0 +1,16 @@
+/* BASE: tokens shared by every part. Colours come from the printed leaflet. */
+:root{--slate:#121214;--slate2:#222428;--red:#C8261B;--red-d:#A81E14;--cream:#F4E4BE;--gold:#C9A24B;--leaf:#9BCB2D;
+--teal:#0E5A6E;--olive:#5B6B0A;--forest:#0F6B45;--sea:#1B8A7A;--brown:#5E3A0E;--ink:#FFF8EA;
+--display:'Rozha One','Yatra One',serif;--deva:'Yatra One',serif;--ui:'Mukta',sans-serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--slate);color:var(--ink);font:500 17px/1.6 var(--ui);-webkit-font-smoothing:antialiased}
+a{color:inherit}ul{list-style:none;padding:0}
+.btn{display:inline-block;padding:13px 26px;border-radius:99px;font:800 16px var(--ui);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.red{background:var(--red);color:#fff;box-shadow:0 8px 22px #d42a1e55}.btn.red:hover{background:var(--red-d)}
+.btn.ghost{border-color:var(--cream);color:var(--cream)}.btn.ghost:hover{background:var(--cream);color:var(--slate)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.crest{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;background:var(--red);border-radius:50%;box-shadow:inset 0 0 0 4px #ffffff30,inset 0 0 0 9px #00000018;color:#fff}
+.crest b{font:800 1em var(--ui);line-height:1}.crest i{font:700 .45em var(--ui);font-style:normal;letter-spacing:.12em}
+.product-media-slot{display:grid;place-items:center;text-align:center;color:#8a5a1a;font:700 11px var(--ui)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

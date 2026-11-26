@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sakshi's Rasoi | साक्षीस् रसोई मसाले</title>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Yatra+One&family=Mukta:wght@500;700;800&display=swap" rel="stylesheet">
+<!-- One stylesheet + one script per part. Add the next part's files here as we build it. -->
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/story.css">
+<link rel="stylesheet" href="css/vault.css">
+<link rel="stylesheet" href="css/finder.css">
+<link rel="stylesheet" href="css/desk.css">
+<link rel="stylesheet" href="css/footer.css">
+</head>
+<body data-mode="retail">
+
+<!-- ============ PART 1: HEADER (css/header.css, js/header.js) ============ -->
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Sakshi's Rasoi home">
+    <span class="crest"><svg viewBox="0 0 40 40" width="22" height="22"><path d="M20 18C14 15 12 9 13 5c5 1 8 5 7 13Z" fill="#9BCB2D"/><path d="M20 18c6-3 8-9 7-13-5 1-8 5-7 13Z" fill="#B7DC4B"/></svg><b>Sakshi's</b><i>RASOI</i></span>
+    <span class="brand-mr">साक्षीज् रसोई मसाले</span>
+  </a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#story">Story</a><a href="#vault">Spice Vault</a><a href="#finder">Flavor Lab</a><a href="#desk">Bulk Desk</a>
+  </nav>
+  <div class="actions">
+    <div class="mode" role="group" aria-label="Shopping mode">
+      <span class="mode-pill"></span>
+      <button data-mode="retail" class="on">Home &amp; Retail</button>
+      <button data-mode="wholesale">Wholesale B2B</button>
+    </div>
+    <button class="cart" id="cartBtn" aria-label="Cart">Cart <b id="cartCount">0</b></button>
+  </div>
+</header>
+
+<main id="top">
+<!-- ============ PART 2: HERO (css/hero.css, js/hero.js) ============ -->
+<section class="hero">
+  <div class="hero-copy">
+    <p class="kicker">Bahirewadi · Panhala · Kolhapur</p>
+    <h1>Pure Aromas,<br>Timeless Traditions</h1>
+    <p class="mr">रांगड्या कोल्हापूरची चव</p>
+    <p class="lead">Stone-ground masalas that began on a housewife's stove and now come from an FSSAI-compliant factory. Same recipes, same heat.</p>
+    <div class="cta"><a class="btn red" href="#vault">Explore Spice Vault</a><a class="btn ghost" href="#desk" id="sampleBtn">Request Commercial Sample Pack</a></div>
+    <ul class="trust"><li>Stone-ground</li><li>No fillers or dyes</li><li>Ships nationwide</li></ul>
+  </div>
+  <div class="still" id="still">
+    <img class="p chutney" src="assets/chutney.png" alt="Sakshi's Rasoi Kolhapuri Kanda Lasun Chatni pouches">
+    <img class="p chicken" src="assets/chicken.png" alt="Special Kolhapuri Chicken Masala 100g box">
+    <img class="p biryani" src="assets/biryani.png" alt="Special Kolhapuri Biryani Masala 100g box">
+    <img class="p mutton" src="assets/mutton.png" alt="Special Kolhapuri Mutton Masala 100g box">
+  </div>
+  </section>
+
+<!-- ============ PART 3: FOUNDER STORY (css/story.css, js/story.js) ============ -->
+<section class="story" id="story">
+  <figure class="story-photo reveal">
+    <img src="assets/story.jpg" alt="Whole peppercorns, chilli and coriander in stone bowls on a slate surface" loading="lazy">
+    <!-- Replace with a photo of the founder or the home kitchen when available -->
+    <figcaption>Stone bowls, whole spices, slow grinding.</figcaption>
+  </figure>
+  <div class="story-copy">
+    <p class="kicker">The Rasoi Secret</p>
+    <h2 class="reveal">A recipe from one kitchen, now on every shelf</h2>
+    <p class="reveal">Sakshi's Rasoi began on a home stove in Bahirewadi, Tal. Panhala, Dist. Kolhapur, where a housewife ground masalas the way her family always had. Neighbours asked for packets. Packets became a factory.</p>
+    <p class="reveal">The recipes did not change. Every blend is still made for cooks who know what Kolhapuri food should taste like: bold, layered and honest.</p>
+    <ol class="pillars">
+      <li class="reveal"><span>01</span><h3>Traditional stone-grinding</h3><p>Slow grinding keeps the volatile aromatic oils that fast mills burn off.</p></li>
+      <li class="reveal"><span>02</span><h3>Unadulterated purity</h3><p>No added starch, artificial dyes or fillers. Only spice.</p></li>
+      <li class="reveal"><span>03</span><h3>Direct factory pricing</h3><p>For regional shopkeepers and bulk stockists, with no middlemen.</p></li>
+      <li class="reveal"><span>04</span><h3>Nationwide shipping</h3><p>From our Kolhapur facility to kitchens and shops across India.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ PART 4: SPICE VAULT (css/vault.css, js/data.js, js/vault.js) ============ -->
+<section class="vault" id="vault">
+  <p class="kicker">The Spice Vault</p>
+  <h2>26 blends, ground the Kolhapuri way</h2>
+  <p class="vault-sub">Choose a pack for your kitchen, or switch to Wholesale for loose bulk at factory rates from 1 kg.</p>
+  <div class="slabs"><div><b>1–10 kg</b><span>Base factory rate</span></div><div><b>11–50 kg</b><span>Extra 5% bulk discount</span></div><div><b>Above 50 kg</b><span>12% stockist slab + freight guidance</span></div></div>
+  <div class="vchips" id="vaultChips"></div>
+  <div class="vgrid" id="vaultGrid"></div>
+</section>
+
+<!-- ============ PART 5: FLAVOR FINDER (css/finder.css, js/finder.js) ============ -->
+<section class="finder" id="finder">
+  <div class="finder-intro"><p class="kicker">The Flavor Lab</p><h2>Not sure which masala?</h2><p>Two questions and we'll point you to the right blend, with a tip on how to cook with it.</p></div>
+  <div id="finderPanel" aria-live="polite"></div>
+</section>
+
+<!-- ============ PART 6: BULK DESK + PROFORMA INVOICE (css/desk.css, js/desk.js) ============ -->
+<section class="desk" id="desk">
+  <p class="kicker">Wholesale desk</p>
+  <h2>Bulk orders and GST proforma invoice</h2>
+  <p class="desk-sub">Stockists and commercial kitchens can build a multi-blend order and get an instant proforma invoice with slab discounts and 5% GST.</p>
+  <div id="deskTeaser"><p>The Bulk Desk is for wholesale buyers. Switch to Wholesale to see loose-bulk pricing and build an invoice.</p><button class="btn red">Switch to Wholesale</button></div>
+  <div id="deskBody">
+    <div class="dtable"><table><thead><tr><th>Blend</th><th>Kg</th><th>Rate/kg</th><th>Slab</th><th>Amount</th><th></th></tr></thead><tbody id="deskRows"></tbody></table>
+      <div class="dadd"><select id="deskSel" aria-label="Add a blend"></select><input id="deskKg" type="number" min="1" value="1" aria-label="kg"><button class="btn ghost" id="deskAdd">Add</button></div>
+      <div id="deskSum"></div></div>
+    <div class="dform"><h3>Buyer details</h3>
+      <input id="bName" class="full" placeholder="Business name"><input id="bPerson" placeholder="Contact person"><input id="bPhone" placeholder="Phone"><input id="bCity" class="full" placeholder="State / City"><input id="bGst" class="full" placeholder="GSTIN (15 characters)" maxlength="15" style="text-transform:uppercase">
+      <label class="full"><input type="checkbox" id="bSample"> Include a commercial sample pack request</label>
+      <p class="dnote">FSSAI compliant · Direct factory pricing</p><p id="deskErr" role="alert"></p>
+      <div class="dact"><button class="btn red" id="deskInv">Generate Proforma Invoice</button><button class="btn ghost" id="deskDl">Download invoice</button><button class="btn ghost" id="deskCat">Product catalog</button></div></div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ PART 7: FOOTER (css/footer.css, js/footer.js) ============ -->
+<footer class="site-footer">
+  <div class="fcta"><h2>Stock the real taste of Kolhapur in your shop</h2>
+    <div><a class="btn red" href="#desk" onclick="window.RasoiMode&&RasoiMode.set('wholesale')">Request Commercial Sample Pack</a><a class="btn ghost" href="tel:+919673875614">Call the Commercial Desk</a></div></div>
+  <div class="fcols">
+    <div class="fbrand"><span class="crest"><svg viewBox="0 0 40 40"><path d="M20 18C14 15 12 9 13 5c5 1 8 5 7 13Z" fill="#9BCB2D"/><path d="M20 18c6-3 8-9 7-13-5 1-8 5-7 13Z" fill="#B7DC4B"/></svg><b>Sakshi's</b><i>RASOI</i></span>
+      <span class="fmr2">साक्षीज् रसोई मसाले</span><p>Authentic Maharashtrian and Indian masalas, stone-ground in Kolhapur.</p></div>
+    <div><h4>Factory</h4><p>Sakshi's Rasoi<br>Bahirewadi, Tal. Panhala,<br>Dist. Kolhapur, Maharashtra,<br>India</p></div>
+    <div><h4>Customer care &amp; commercial desk</h4><ul><li><a href="tel:+919673875614">+91 9673875614</a></li><li><a href="tel:+919960903404">+91 9960903404</a></li><li><a href="mailto:saritakarmbalkar576@gmail.com">saritakarmbalkar576@gmail.com</a></li></ul></div>
+    <div><h4>Explore</h4><ul><li><a href="#story">Our story</a></li><li><a href="#vault">Spice Vault</a></li><li><a href="#finder">Flavor Lab</a></li><li><a href="#desk">Bulk Desk</a></li></ul></div>
+  </div>
+  <div class="fbase"><span id="fssaiLine"></span><span>© <span id="yr"></span> Sakshi's Rasoi. <b>PURE SPICES</b></span></div>
+</footer>
+
+
+<script src="js/header.js"></script>
+<script src="js/data.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/story.js"></script>
+<script src="js/vault.js"></script>
+<script src="js/finder.js"></script>
+<script src="js/desk.js"></script>
+<script src="js/footer.js"></script>
+</body></html>

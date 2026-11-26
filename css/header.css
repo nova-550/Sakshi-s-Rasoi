@@ -1,0 +1,18 @@
+/* PART 1: HEADER */
+.site-header{position:sticky;top:0;z-index:50;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;padding:10px 32px;background:rgba(23,24,27,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:3px solid var(--red)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand .crest{width:54px;height:54px;font-size:11px;gap:1px}.brand .crest svg{width:20px;height:20px;margin-bottom:-2px}
+.brand-mr{font:400 25px/1 var(--deva);color:#fff;white-space:nowrap}
+.nav{display:flex;justify-content:center;gap:6px}
+.nav a{padding:8px 16px;border-radius:99px;text-decoration:none;font:800 16px var(--ui);color:var(--cream);transition:background .2s}
+.nav a:hover{background:#ffffff14;color:#fff}
+.actions{display:flex;align-items:center;gap:14px}
+.mode{position:relative;display:grid;grid-template-columns:1fr 1fr;background:#ffffff12;border:1px solid #ffffff22;border-radius:99px;padding:4px}
+.mode button{position:relative;z-index:1;background:none;border:0;color:var(--cream);font:800 14px var(--ui);padding:8px 18px;border-radius:99px;cursor:pointer;white-space:nowrap;transition:color .25s}
+.mode button.on{color:#fff}
+.mode-pill{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);background:var(--red);border-radius:99px;transition:transform .35s cubic-bezier(.5,1.4,.5,1)}
+body[data-mode=wholesale] .mode-pill{transform:translateX(100%)}
+.cart{background:var(--cream);color:var(--slate);border:0;border-radius:99px;padding:9px 18px;font:800 15px var(--ui);cursor:pointer}
+.cart b{background:var(--red);color:#fff;border-radius:99px;padding:1px 8px;margin-left:4px}
+@media(max-width:1000px){.nav{display:none}.site-header{grid-template-columns:1fr auto}}
+@media(max-width:640px){.site-header{padding:8px 14px}.brand-mr{display:none}.mode button{padding:7px 10px;font-size:12px}}
