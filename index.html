@@ -53,24 +53,53 @@
   </section>
 
 <!-- ============ PART 3: FOUNDER STORY (css/story.css, js/story.js) ============ -->
+<!-- Standing subject: assets/subject-1.png to subject-5.png are transparent PNG cutouts (stand-ins now). Replace with cutouts of the founder. -->
+<!-- Slide photos: replace assets/journey-1.jpg to journey-5.jpg with real photos. Edit the text below as needed. -->
 <section class="story" id="story">
-  <figure class="story-photo reveal">
-    <img src="assets/story.jpg" alt="Whole peppercorns, chilli and coriander in stone bowls on a slate surface" loading="lazy">
-    <!-- Replace with a photo of the founder or the home kitchen when available -->
-    <figcaption>Stone bowls, whole spices, slow grinding.</figcaption>
-  </figure>
-  <div class="story-copy">
-    <p class="kicker">The Rasoi Secret</p>
-    <h2 class="reveal">A recipe from one kitchen, now on every shelf</h2>
-    <p class="reveal">Sakshi's Rasoi began on a home stove in Bahirewadi, Tal. Panhala, Dist. Kolhapur, where a housewife ground masalas the way her family always had. Neighbours asked for packets. Packets became a factory.</p>
-    <p class="reveal">The recipes did not change. Every blend is still made for cooks who know what Kolhapuri food should taste like: bold, layered and honest.</p>
-    <ol class="pillars">
-      <li class="reveal"><span>01</span><h3>Traditional stone-grinding</h3><p>Slow grinding keeps the volatile aromatic oils that fast mills burn off.</p></li>
-      <li class="reveal"><span>02</span><h3>Unadulterated purity</h3><p>No added starch, artificial dyes or fillers. Only spice.</p></li>
-      <li class="reveal"><span>03</span><h3>Direct factory pricing</h3><p>For regional shopkeepers and bulk stockists, with no middlemen.</p></li>
-      <li class="reveal"><span>04</span><h3>Nationwide shipping</h3><p>From our Kolhapur facility to kitchens and shops across India.</p></li>
-    </ol>
+  <div class="story-head"><p class="kicker">The Rasoi Secret</p>
+    <h2 class="reveal">Every great brand starts with one determined woman and one honest recipe</h2></div>
+  <div class="show reveal" id="show" tabindex="0" aria-roledescription="carousel" aria-label="The founder's journey">
+    <div class="slides">
+      <article class="slide" aria-roledescription="slide" aria-label="1 of 5">
+        <figure><img src="assets/journey-1.jpg" alt="A home kitchen in Bahirewadi, Panhala"></figure>
+        <div class="depth" aria-hidden="true"><span class="num">01</span><span class="spot"></span><span class="floor"></span><img class="subj" src="assets/subject-1.png" alt="" onerror="this.remove()"></div>
+        <div class="stxt"><span class="chap">Chapter 01 · The kitchen</span><h3>It began at a stove</h3><p>A housewife in Bahirewadi. No factory, no brand, no shortcuts. Only the masala her family had always trusted and the patience to make it properly. Every lasting thing starts as something ordinary, done with care.</p></div>
+        <span class="scap">A home kitchen in Bahirewadi, Panhala</span>
+      </article>
+      <article class="slide" aria-roledescription="slide" aria-label="2 of 5">
+        <figure><img src="assets/journey-2.jpg" alt="Spices ground, sorted and packed by hand"></figure>
+        <div class="depth" aria-hidden="true"><span class="num">02</span><span class="spot"></span><span class="floor"></span><img class="subj" src="assets/subject-2.png" alt="" onerror="this.remove()"></div>
+        <div class="stxt"><span class="chap">Chapter 02 · The first packets</span><h3>One packet became many</h3><p>Neighbours tasted it and came back. Then their relatives asked. Word of mouth did what no advertisement could: it proved the taste was real, and it asked her to keep going.</p></div>
+        <span class="scap">Spices ground, sorted and packed by hand</span>
+      </article>
+      <article class="slide" aria-roledescription="slide" aria-label="3 of 5">
+        <figure><img src="assets/journey-3.jpg" alt="Whole spices, slow stone-grinding"></figure>
+        <div class="depth" aria-hidden="true"><span class="num">03</span><span class="spot"></span><span class="floor"></span><img class="subj" src="assets/subject-3.png" alt="" onerror="this.remove()"></div>
+        <div class="stxt"><span class="chap">Chapter 03 · The craft</span><h3>Patience over speed</h3><p>Stone-grinding is slow, and she never swapped it for speed. Slow grinding keeps the aromatic oils that make Kolhapuri food come alive. The harder way showed up in every plate.</p></div>
+        <span class="scap">Whole spices, slow stone-grinding</span>
+      </article>
+      <article class="slide" aria-roledescription="slide" aria-label="4 of 5">
+        <figure><img src="assets/journey-4.jpg" alt="The Kolhapuri range today"></figure>
+        <div class="depth" aria-hidden="true"><span class="num">04</span><span class="spot"></span><span class="floor"></span><img class="subj" src="assets/subject-4.png" alt="" onerror="this.remove()"></div>
+        <div class="stxt"><span class="chap">Chapter 04 · The growth</span><h3>A kitchen became a factory</h3><p>Today the same recipes are made in an FSSAI-compliant facility in Panhala, packed in boxes and pouches and sent to shops across India. The scale grew. The standard did not move.</p></div>
+        <span class="scap">The Kolhapuri range today</span>
+      </article>
+      <article class="slide" aria-roledescription="slide" aria-label="5 of 5">
+        <figure><img src="assets/journey-5.jpg" alt="Cook boldly. Trust your hands."></figure>
+        <div class="depth" aria-hidden="true"><span class="num">05</span><span class="spot"></span><span class="floor"></span><img class="subj" src="assets/subject-5.png" alt="" onerror="this.remove()"></div>
+        <div class="stxt"><span class="chap">Chapter 05 · The promise</span><h3>Your kitchen is next</h3><p>Every pack carries one belief: ordinary kitchens can build extraordinary things. Cook boldly, trust your hands, and keep the tradition alive on your own stove.</p></div>
+        <span class="scap">Cook boldly. Trust your hands.</span>
+      </article>
+    </div>
+    <div class="ctrl"><div class="segs" id="segs"><button aria-label="Go to chapter 1"><span>The kitchen</span></button><button aria-label="Go to chapter 2"><span>The first packets</span></button><button aria-label="Go to chapter 3"><span>The craft</span></button><button aria-label="Go to chapter 4"><span>The growth</span></button><button aria-label="Go to chapter 5"><span>The promise</span></button></div>
+      <div class="nav2"><span class="cnt" id="cnt">01 / 05</span><button class="arr" id="prev" aria-label="Previous slide">←</button><button class="arr" id="next" aria-label="Next slide">→</button></div></div>
   </div>
+  <ol class="pillars">
+    <li class="reveal"><span>01</span><h3>Traditional stone-grinding</h3><p>Slow grinding keeps the volatile aromatic oils that fast mills burn off.</p></li>
+    <li class="reveal"><span>02</span><h3>Unadulterated purity</h3><p>No added starch, artificial dyes or fillers. Only spice.</p></li>
+    <li class="reveal"><span>03</span><h3>Direct factory pricing</h3><p>For regional shopkeepers and bulk stockists, with no middlemen.</p></li>
+    <li class="reveal"><span>04</span><h3>Nationwide shipping</h3><p>From our Kolhapur facility to kitchens and shops across India.</p></li>
+  </ol>
 </section>
 
 <!-- ============ PART 4: SPICE VAULT (css/vault.css, js/data.js, js/vault.js) ============ -->
